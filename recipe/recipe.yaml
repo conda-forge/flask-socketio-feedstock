@@ -1,5 +1,5 @@
 context:
-  version: "5.7.2"
+  version: "5.7.3"
 
 package:
   name: flask-socketio
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/flask-socketio/flask_socketio-${{ version }}.tar.gz
-  sha256: 6b2f967f24f693f2316d108b2d2125642db856b2681c12e60ded9bff1b8035e0
+  sha256: 0cc9da2eb48363acd9084a7a87343db7e7093e51a79d57c6b6d9ad99b55a22a7
 
 build:
   number: 0
